@@ -1,0 +1,13 @@
+{
+  "id": "1c5c3467-045f-4625-9fa4-e67a968b739e",
+  "name": "ItsyBitsy ESP32 RGB Blink",
+  "description": "Enable NeoPixel power on GPIO2 and blink the onboard NeoPixel on GPIO0 at low brightness.",
+  "boards": [
+    "adafruit/itsybitsy-esp32"
+  ],
+  "upstream": "https://github.com/espressif/esp-idf/blob/f5c3654a1c2d2a01f7f67def7a0dc48e691f63c0/examples/get-started/blink/main/blink_example_main.c",
+  "tags": [
+    "example"
+  ],
+  "author_id": "espressif"
+}
