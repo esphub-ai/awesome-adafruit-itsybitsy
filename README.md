@@ -12,7 +12,6 @@ EspHub projects and firmware examples for Adafruit ItsyBitsy ESP32 series.
 
 | Slug | Name | Boards | EspHub Project ID |
 |---|---|---|---|
-| `rgb-blink` | ItsyBitsy ESP32 RGB Blink | `adafruit/itsybitsy-esp32` | `1c5c3467-045f-4625-9fa4-e67a968b739e` |
 
 ## Local Validation & Build
 
